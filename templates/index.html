@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }} – Starter Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header class="hero">
+            <span class="badge">Milestone 1 Ready · v{{ app_version }} · {{ env_name }}</span>
+            <h1>{{ app_name }}</h1>
+            <p class="subtitle">{{ app_tagline }}</p>
+            <div class="actions">
+                <a class="btn primary" href="/api/health" target="_blank">Check /api/health</a>
+                <a class="btn secondary" href="/api/config-status" target="_blank">View /api/config-status</a>
+            </div>
+        </header>
+
+        <section class="status-card">
+            <h2>Live Server Status</h2>
+            <p id="health-status" class="status-text">Checking server health...</p>
+        </section>
+
+        <section>
+            <h2>Multi-Agent Architecture Roadmap</h2>
+            <p class="section-note">
+                These specialist agents are designed in <code>ARCHITECTURE.md</code> and will be implemented in the next milestones.
+            </p>
+            <div class="agent-grid">
+                {% for agent in agents %}
+                <article class="agent-card">
+                    <div class="agent-header">
+                        <h3>{{ agent.name }}</h3>
+                        <span class="pill">{{ agent.status }}</span>
+                    </div>
+                    <p>{{ agent.role }}</p>
+                </article>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

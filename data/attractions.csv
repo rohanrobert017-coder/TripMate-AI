@@ -1,0 +1,37 @@
+attraction_id,destination,name,category,description,tags,estimated_cost_usd,duration_hours,rating,best_time
+A01,Paris,Louvre Museum,art,"World-famous art museum housing the Mona Lisa and classical masterpieces.","art history culture museum indoor",22,3.5,4.8,morning
+A02,Paris,Eiffel Tower & Champ de Mars,landmark,"Iconic iron tower with panoramic city views and nearby gardens.","landmark architecture romance views photography",32,2.0,4.8,evening
+A03,Paris,Montmartre & Sacre-Coeur,culture,"Hilltop artists district with charming cafes and basilica views.","culture art romance walking cafes",0,2.5,4.7,afternoon
+A04,Paris,Seine River Evening Cruise,relaxation,"Scenic boat ride past illuminated monuments along the Seine.","romance relaxation views sightseeing evening",18,1.5,4.7,evening
+A05,Paris,Le Marais Food & Market Walk,food,"Historic quarter packed with bakeries, falafel spots, and boutiques.","food shopping culture walking local",30,2.5,4.6,afternoon
+A06,Paris,Luxembourg Gardens,nature,"Expansive manicured park popular for picnics and relaxing strolls.","nature relaxation family free walking",0,1.5,4.7,morning
+A07,Tokyo,Senso-ji Temple & Asakusa,culture,"Tokyo's oldest Buddhist temple surrounded by traditional market streets.","culture history shrines shopping local",0,2.0,4.8,morning
+A08,Tokyo,Shibuya Crossing & Hachiko,city,"Famous bustling intersection with trendy shops, cafes, and skyline views.","city nightlife shopping photography modern",0,2.0,4.7,evening
+A09,Tokyo,Tsukiji Outer Market,food,"Lively market offering fresh sushi, street snacks, and green tea.","food local culture breakfast walking",28,2.0,4.7,morning
+A10,Tokyo,Meiji Shrine & Yoyogi Park,nature,"Peaceful forested Shinto shrine tucked beside a spacious urban park.","nature shrines relaxation culture free",0,2.0,4.8,morning
+A11,Tokyo,teamLab Digital Art Museum,art,"Immersive interactive digital art installation experience.","art technology indoor modern family",32,2.5,4.9,afternoon
+A12,Tokyo,Akihabara Electric Town,shopping,"Energetic district for anime collectibles, retro games, and electronics.","shopping anime technology nightlife culture",20,2.5,4.5,afternoon
+A13,Bali,Ubud Rice Terraces (Tegallalang),nature,"Emerald terraced rice fields ideal for sunrise walks and photography.","nature photography adventure walking scenic",5,2.5,4.7,morning
+A14,Bali,Uluwatu Cliff Temple & Kecak Dance,culture,"Dramatic oceanfront temple hosting sunset traditional fire dance.","culture temples views sunset romance",15,2.5,4.8,evening
+A15,Bali,Seminyak Beach & Sunset Lounge,beach,"Sandy beach popular for gentle waves, relaxing sunbeds, and sunsets.","beach relaxation sunset food nightlife",10,3.0,4.5,afternoon
+A16,Bali,Tirta Empul Water Temple,wellness,"Sacred Hindu spring temple known for traditional purification rituals.","wellness temples culture history peaceful",4,2.0,4.7,morning
+A17,Bali,Mount Batur Sunrise Trek,adventure,"Guided early-morning volcano hike rewarding trekkers with crater views.","adventure nature hiking views outdoor",45,4.5,4.8,morning
+A18,Bali,Ubud Art Market & Local Warungs,food,"Craft market paired with affordable, flavorful Balinese street food.","food shopping culture budget local",15,2.0,4.5,afternoon
+A19,Rome,Colosseum & Roman Forum,history,"Monumental ancient amphitheater and ruins at the heart of Rome.","history architecture landmark culture walking",24,3.0,4.9,morning
+A20,Rome,Vatican Museums & Sistine Chapel,art,"Vast papal art collection culminating in Michelangelo's famous ceiling.","art history culture museum indoor",26,3.5,4.8,morning
+A21,Rome,Trastevere Evening Food Crawl,food,"Cobblestone neighborhood known for trattorias, gelato, and lively alleys.","food nightlife culture local romance",35,2.5,4.8,evening
+A22,Rome,Trevi Fountain & Spanish Steps,landmark,"Baroque fountain and grand staircase ideal for classic photo stops.","landmark architecture romance walking free",0,1.5,4.7,evening
+A23,Rome,Villa Borghese Gardens,nature,"Quiet hilltop park with shaded paths, rowboats, and city lookouts.","nature relaxation family free walking",0,2.0,4.6,afternoon
+A24,Rome,Pantheon & Piazza Navona,architecture,"Well-preserved ancient dome surrounded by bustling piazza cafes.","architecture history culture cafes central",6,2.0,4.8,afternoon
+A25,New York,Central Park Stroll & Bethesda Terrace,nature,"Iconic urban park with lakes, bridges, and quiet wooded trails.","nature relaxation walking family free",0,2.5,4.8,morning
+A26,New York,Metropolitan Museum of Art,art,"Expansive art museum spanning thousands of years of global history.","art history culture museum indoor",30,3.0,4.9,afternoon
+A27,New York,Top of the Rock Observation Deck,landmark,"Panoramic skyline views over Midtown Manhattan and Central Park.","landmark views photography city architecture",44,1.5,4.7,evening
+A28,New York,Chelsea Market & High Line,food,"Elevated rail park linked to a vibrant indoor gourmet food hall.","food walking shopping city local",25,2.5,4.7,afternoon
+A29,New York,Brooklyn Bridge & DUMBO Walk,architecture,"Scenic pedestrian crossing offering classic Manhattan skyline views.","architecture walking photography romance free",0,2.0,4.8,morning
+A30,New York,Times Square & Broadway District,nightlife,"Bright neon hub surrounded by theaters, restaurants, and late-night spots.","nightlife city entertainment shopping modern",0,2.0,4.5,evening
+A31,Jaipur,Amber Fort,history,"Grand hilltop sandstone fort blending Rajput and Mughal architecture.","history architecture heritage views landmark",8,3.0,4.8,morning
+A32,Jaipur,Hawa Mahal (Palace of Winds),architecture,"Iconic pink honeycomb facade built for royal street-view breezes.","architecture history photography landmark culture",3,1.5,4.6,morning
+A33,Jaipur,City Palace & Jantar Mantar,culture,"Royal museum complex adjacent to a historic astronomical observatory.","culture history architecture museum heritage",10,2.5,4.7,afternoon
+A34,Jaipur,Johari & Bapu Bazaar Shopping,shopping,"Colorful markets famous for textiles, block prints, and jewelry.","shopping culture budget local walking",15,2.5,4.5,afternoon
+A35,Jaipur,Nahargarh Fort Sunset Point,views,"Ridge-top fort overlooking Jaipur with memorable golden-hour views.","views romance history sunset photography",4,2.0,4.7,evening
+A36,Jaipur,Chokhi Dhani Traditional Dinner,food,"Cultural village experience featuring folk dance and Rajasthani thali.","food culture family heritage evening",18,3.0,4.6,evening

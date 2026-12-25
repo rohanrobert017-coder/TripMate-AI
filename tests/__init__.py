@@ -1,0 +1,3 @@
+"""
+TripMate AI - Tests Package
+"""
